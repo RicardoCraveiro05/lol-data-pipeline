@@ -5,6 +5,8 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supabase-336791?logo=postgresql&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+**Português** | [English](README.en.md)
+
 Pipeline de dados de League of Legends, da API da Riot a um painel no Power BI.
 
 > **EN:** End-to-end League of Legends data pipeline (Riot API → Python → Supabase/PostgreSQL → dbt → Power BI), built with a medallion architecture and a star schema.
