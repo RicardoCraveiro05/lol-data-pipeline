@@ -4,7 +4,7 @@ Pipeline de dados de League of Legends, de ponta a ponta: da API da Riot a um pa
 
 > **EN:** End-to-end League of Legends data pipeline (Riot API → Python → Supabase/PostgreSQL → dbt → Power BI), built with a medallion architecture and a star schema.
 
-![Painel](docs/img/painel-escuro.png)
+![Painel de desempenho do jogador](docs/painel.png)
 
 ## Visão geral
 
